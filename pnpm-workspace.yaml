@@ -2,6 +2,6 @@ allowBuilds:
   esbuild: true
 overrides:
   shell-quote@1.10.0: ^1.12.0
-auditConfig:
-  ignoreGhsas:
+audit:
+  ignore:
     - GHSA-86w9-cpqp-85rv
